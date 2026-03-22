@@ -1,0 +1,12 @@
+{
+  "name": "claude-code-sync-test",
+  "version": "1.0.0",
+  "description": "Basic project to test Claude Code sync across multiple devices",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "history": "node index.js history"
+  },
+  "keywords": ["claude", "sync", "test"],
+  "license": "MIT"
+}
